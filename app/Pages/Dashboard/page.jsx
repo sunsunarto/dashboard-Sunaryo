@@ -1,11 +1,13 @@
 "use client";
 import react from "react";
 import Link from "next/link";
-import { Menu, Layout } from "antd";
+import { Menu, Layout, Typography, Button } from "antd";
 import { UserOutlined, DashboardOutlined, SettingOutlined, LogoutOutlined } from "@ant-design/icons";
 
 const { Header, Content } = Layout;
+const { Title, Paragraph } = Typography;
 function Dashboard() {
+    
     return (
         <div className="">
             <Header>
@@ -24,8 +26,13 @@ function Dashboard() {
                     </Menu.Item>
                 </Menu>
             </Header>
-            <Content>
-                <h1>Dashboard</h1>
+            <Content className="text-center">
+                <Title>Dashboard</Title>
+                <Paragraph>
+                    <Link href="/Pages/Student.js">
+                        <Button type="primary">Go to Student</Button>
+                    </Link>
+                </Paragraph>
 
             </Content>
 

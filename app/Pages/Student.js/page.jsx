@@ -50,7 +50,7 @@ export default function Student() {
           <Text><CheckCircleOutlined /> <strong>Status:</strong> Active</Text>
           <Space style={{ marginTop: "16px" }}>
             <Button type="primary">View Profile</Button>
-            <Button type="default"><Link href="/Pages/Dashboard.js">Log Out</Link></Button>
+            <Button type="default"><Link href="/">Log Out</Link></Button>
           </Space>
         </Space>
       </Card>

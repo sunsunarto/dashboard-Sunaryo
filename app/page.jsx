@@ -12,7 +12,7 @@ export default function Home({ from }) {
     <div className="home text-center mt-50">
       <h1 className="title text-3xl">welcome to student information</h1>
       <div className="button">
-        <Link href="/Pages/Dashboard.js">
+        <Link href="/Pages/Dashboard">
           <Button type="primary">Go to Dashboard</Button>
         </Link>
       </div>
